@@ -26,6 +26,8 @@ The dataset contains real-world data science job postings from 2023, including:
 - **📍 Locations**
 - **🛠️ Skills**
 
+Note: The majority of job postings in this dataset are from the United States, which influences the salary distributions shown. Non-US figures are based on smaller sample sizes and should be interpreted with that in mind.
+
 ## Dashboard Build
 
 ### 📉 Charts
